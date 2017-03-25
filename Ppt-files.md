@@ -4,6 +4,6 @@
 * [Лекция 4](https://github.com/0x100/java-lessons/raw/fe4bf24495edfe415e99b293a65faafe209e87ed/src/main/resources/ppt/2017_Java_4.pptx)
 * [Лекция 5](https://github.com/0x100/java-lessons/raw/fe4bf24495edfe415e99b293a65faafe209e87ed/src/main/resources/ppt/2017_Java_5.odp)
 * [Лекция 6](https://github.com/0x100/java-lessons/raw/ede80850603ca6cfaeda6434ab0f4114904b8b34/src/main/resources/ppt/2017_Java_6.pptx)
-* [Лекция 7](https://github.com/0x100/java-lessons/raw//0x100/java-lessons/raw/3d900b2f46f2b74ac8407074293a58cc5524fd17/src/main/resources/ppt/2017_Java_7.odp)
+* [Лекция 7](https://github.com//0x100/java-lessons/raw/3d900b2f46f2b74ac8407074293a58cc5524fd17/src/main/resources/ppt/2017_Java_7.odp)
 * [Лекция 8](https://github.com/0x100/java-lessons/raw/3d900b2f46f2b74ac8407074293a58cc5524fd17/src/main/resources/ppt/2017_java_8.odp)
 * [Лекция 9](https://github.com//0x100/java-lessons/raw/3d900b2f46f2b74ac8407074293a58cc5524fd17/src/main/resources/ppt/2017_java_9.odp)
